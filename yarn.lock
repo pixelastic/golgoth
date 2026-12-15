@@ -11854,7 +11854,7 @@ __metadata:
     dayjs: "npm:1.11.23"
     firost: "npm:5.12.0"
     flat: "npm:6.0.1"
-    got: "npm:16.3.1"
+    got: "npm:16.3.2"
     lodash: "npm:4.18.1"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.2"
@@ -11950,9 +11950,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"got@npm:16.3.1":
-  version: 16.3.1
-  resolution: "got@npm:16.3.1"
+"got@npm:16.3.2":
+  version: 16.3.2
+  resolution: "got@npm:16.3.2"
   dependencies:
     "@sindresorhus/is": "npm:^8.1.0"
     byte-counter: "npm:^0.1.0"
@@ -11964,7 +11964,7 @@ __metadata:
     responselike: "npm:^4.0.2"
     type-fest: "npm:^5.10.0"
     uint8array-extras: "npm:^1.6.0"
-  checksum: 10c0/2afc308bbafaa87fa3efb33b71eb5be2c8d71f66c728422c13a5d83342846e181ac1d2fecd051ee11c314aa195b2e5141409cd22d40257701c7cee0ad90995eb
+  checksum: 10c0/0f381ed236394fd53f733cb42f1350725b66b66d07d9b80520228bfecde812c33f6d9e8bd4adaf8686b8ae50de9c1a7b2887d10a4809002104e1a93cac577a35
   languageName: node
   linkType: hard
 
